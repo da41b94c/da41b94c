@@ -1,16 +1,15 @@
-## Hi there 👋
+# Полезный код
 
-<!--
-**da41b94c/da41b94c** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Пишу на PHP и JavaScript. Здесь собираю небольшие инструменты для сайтов, интеграций и фоновых задач. Примеры разбираю на [developer.donnoval.ru](https://developer.donnoval.ru/).
 
-Here are some ideas to get you started:
+## Библиотеки для PHP
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Traffic Source Capture](https://github.com/da41b94c/traffic-source-capture) сохраняет источник первого визита. Если человек пришёл из рассылки, а через неделю вернулся по закладке и оставил заявку, в CRM можно передать исходную кампанию.
+- [Yandex Translate PHP](https://github.com/da41b94c/yandex-translate-php) переводит одну строку или список текстов через Yandex Cloud Translate. Поддерживает повторные запросы при временных ошибках.
+- [PHP Console Logger](https://github.com/da41b94c/php-console-logger) выделяет статусы в терминале и отправляет ошибки в `STDERR`. Подходит для CLI-скриптов и cron.
+
+## Алгоритмы на примерах
+
+[Поиск в ширину](https://github.com/da41b94c/breadth-first-search-php) показывает, как найти маршрут с наименьшим числом перегонов. Если у каждого перегона своя длительность, [алгоритм Дейкстры](https://github.com/da41b94c/dijkstras-algorithm-php) поможет выбрать самый быстрый путь.
+
+[Сайт](https://developer.donnoval.ru/) · [Telegram](https://t.me/helpfulcode)
